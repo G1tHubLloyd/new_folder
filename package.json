@@ -1,0 +1,13 @@
+{
+    "name": "myflix-api",
+    "version": "0.1.0",
+    "description": "Minimal myFlix API for demo/testing",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "express": "^4.18.2",
+        "passport": "^0.6.0"
+    }
+}
